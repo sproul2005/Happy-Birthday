@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Sister 🎉</title>
+  <link rel="stylesheet" href="next.css" />
+</head>
+<body>
+
+  <div class="landing">
+    <h1>🎉 Happy Birthday <span>Didi</span> 🎂</h1>
+    <br>
+    You’ve been my strength, my smile, and my safe place
+<br>Today, I celebrate you with all my heart 💫
+    <p>Let the surprise begin 🎁</p>
+    <button id="startBtn">Start the Journey</button>
+  </div>
+
+  <div id="mainContent" class="hidden">
+    <!-- Background music -->
+    <audio id="bgMusic" loop>
+      <source src="birthday_song.mp3" type="audio/mpeg" />
+    </audio>
+    <button id="musicBtn">🔊</button>
+
+    <!-- Balloons -->
+    <div class="balloon-container"></div>
+
+    <!-- Cake -->
+    <section class="cake-section">
+      <div class="cake">
+        <div class="candle"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+      </div>
+    </section>
+
+    <!-- Photo Slideshow -->
+    <section class="photos">
+      <h2>📷Happy Moments</h2>
+      <div class="slideshow">
+        <img id="photo" src="1.jpg" alt="Photo" />
+        <p id="caption">Your smile lights up the world!</p>
+      </div>
+      <button onclick="prevPhoto()">⏮️</button>
+      <button onclick="nextPhoto()">⏭️</button>
+    </section>
+
+    <!-- Storybook Message -->
+    <section class="storybook">
+      <h2>📖 A Message for You</h2>
+<p>
+  You’re not just my sister — you’re my teacher, my guide, my safe place, and the reason behind so much of who I am today. 💖  
+  <br><br>
+  In your words, I’ve found wisdom. In your presence, I’ve found peace. And in your love, I’ve found a strength that never fades. You’ve taught me not just how to grow, but how to live with heart, courage, and purpose.
+  <br><br>
+  3R, you are my forever inspiration. On your birthday, I just want to say — thank you for being everything. I’m endlessly proud to call you my sister.  
+  <br><br>
+  Happy Birthday, Didi. Stay incredible, stay kind, stay you. 💫
+</p>
+
+    </section>
+
+    <!-- Secret Message -->
+    <section class="secret">
+  <button onclick="revealSecret()">🔐 Reveal Secret Message</button>
+  <p id="secretMsg" class="hidden">
+    Remember when you said you’re always right? Well... you're not. But since it’s your birthday, I’ll let it slide! 😜  
+    <br><br>
+    Love you anyway, my drama queen Didi 💖🎉.
+  </p>
+</section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
